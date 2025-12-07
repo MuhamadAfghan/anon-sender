@@ -1,0 +1,12 @@
+.current_page{
+    color: #3b82f6 ;
+}
+.current_page::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #3b82f6 ;
+}

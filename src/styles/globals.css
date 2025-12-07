@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+    /* 
+    :root {
+      --foreground-rgb: 0, 0, 0;
+      --background-start-rgb: 214, 219, 220;
+      --background-end-rgb: 255, 255, 255;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --foreground-rgb: 255, 255, 255;
+        --background-start-rgb: 0, 0, 0;
+        --background-end-rgb: 0, 0, 0;
+      }
+    }
+
+    body {
+      color: rgb(var(--foreground-rgb));
+      background: linear-gradient(
+          to bottom,
+          transparent,
+          rgb(var(--background-end-rgb))
+        )
+        rgb(var(--background-start-rgb));
+        } */
+       
+       
+       
+       .font-rebond {
+    font-family:ES Rebond Grotesque Extrabold, sans-serif;
+  }
+
+  @layer utilities {
+    .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+  background: transparent;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent; 
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    to bottom,
+    rgba(64, 201, 255, 0.5),
+    rgba(232, 28, 255, 0.5)
+  );
+  /* background: rgb(197, 219, 255);  */
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover { */
+  /* background: rgb(227, 234, 246);  */
+/* } */
+
+@font-face{
+  font-family:ES Rebond Grotesque Extrabold;
+  src:url(https://framerusercontent.com/assets/PO1Sghjzs5qaM3My55EF7Q3iPMM.woff);
+  font-display:swap
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+  @keyframes animate-shake {
+    0%, 10%, 65%, 100% {
+      transform: rotate(0deg) scale(1.0);
+    }
+    30%, 40% {
+        transform: rotate(-1deg) scale(1.05);
+    }
+    35%, 45% {
+        transform: rotate(1deg) scale(1.05);
+    }
+  }
+
+  .pulse {
+    animation: animate-shake 2s ease-in-out infinite;
+  }
+
+   
+  .ellipse{ 
+    clip-path: ellipse(90% 100% at 50% 0%)
+  }
+  
+@media screen and (min-width: 628px) {
+  .sm\:ellipse{ 
+    clip-path: ellipse(100% 100% at 50% 0%)
+  }
+}
+
+
+  #qrcode {
+    /* width: 100%;
+    height: 100%; */ 
+    background-size: cover;
+    border-radius: 31px;
+    --clip-path: path(&quot;M 182 0 c 30.1699 0 45.2548 0 54.6274 9.37258 a 32 32 0 0 1 0 0 c 9.37258 9.37258 9.37258 24.4575 9.37258 54.6274 L 246 182 c 0 30.1699 0 45.2548 -9.37258 54.6274 a 32 32 0 0 1 0 0 c -9.37258 9.37258 -24.4575 9.37258 -54.6274 9.37258 L 64 246 c -30.1699 0 -45.2548 0 -54.6274 -9.37258 a 32 32 0 0 1 0 0 c -9.37258 -9.37258 -9.37258 -24.4575 -9.37258 -54.6274 L 0 64 c 0 -30.1699 0 -45.2548 9.37258 -54.6274 a 32 32 0 0 1 0 0 c 9.37258 -9.37258 24.4575 -9.37258 54.6274 -9.37258 Z&quot;);position: relative;
+  }
+
+
+
+  .btn-to-top {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #5041F2;
+    border: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 0px 4px rgba(180, 160, 255, 0.253);
+    cursor: pointer;
+    transition-duration: 0.3s;
+    overflow: hidden;
+    position:fixed;
+    z-index: 999;
+    bottom: 20px;
+    right: 20px;
+  }
+  
+  .icon-to-top {
+    width: 12px;
+    transition-duration: 0.3s;
+  }
+  
+  .icon-to-top path {
+    fill: white;
+  }
+  
+  .btn-to-top:hover {
+    width: 140px;
+    border-radius: 50px;
+    transition-duration: 0.3s;
+    background-color: #D397FA;
+    align-items: center;
+  }
+  
+  .btn-to-top:hover .icon-to-top {
+    /* width: 20px; */
+    transition-duration: 0.3s;
+    transform: translateY(-200%);
+  }
+  
+  .btn-to-top::before {
+    position: absolute;
+    bottom: -20px;
+    content: "Back to Top";
+    color: white;
+    /* transition-duration: .3s; */
+    font-size: 0px;
+  }
+  
+  .btn-to-top:hover::before {
+    font-size: 13px;
+    opacity: 1;
+    bottom: unset;
+    /* transform: translateY(-30px); */
+    transition-duration: 0.3s;
+  }
+  
+
+  .font-poppins{
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+  
+  .font-poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+  }
+  
+  .font-poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+  
+  .font-poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .font-poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+  .font-poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+  }
+  
+  .font-poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .font-poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+  }
+  
+  .font-poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+  }
+  
+  .font-poppins-thin-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+  }
+  
+  .font-poppins-extralight-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+  }
+  
+  .font-poppins-light-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+  }
+  
+  .font-poppins-regular-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  .font-poppins-medium-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+  }
+  
+  .font-poppins-semibold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+  }
+  
+  .font-poppins-bold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+  }
+  
+  .font-poppins-extrabold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+  }
+  
+  .font-poppins-black-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+  }
+  
